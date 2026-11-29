@@ -1,0 +1,8 @@
+[
+  {
+    "event_id": "Event #9921",
+    "timestamp": "4 mins ago",
+    "merchant_id": "M-409",
+    "alert": "Chargeback spike at 4.8% (19 disputed transactions). Automatic 24-hour payout hold triggered."
+  }
+]

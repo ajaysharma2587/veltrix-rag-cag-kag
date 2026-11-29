@@ -1,0 +1,17 @@
+[
+  {
+    "source": "Vendor V-91",
+    "relation": "OWNED_BY (60%)",
+    "target": "Aether Logistics Ltd"
+  },
+  {
+    "source": "Aether Logistics Ltd",
+    "relation": "DIRECTED_BY",
+    "target": "R. Vance"
+  },
+  {
+    "source": "R. Vance",
+    "relation": "UBO_OF",
+    "target": "Kestrel Holdings (OFAC Sanctioned)"
+  }
+]

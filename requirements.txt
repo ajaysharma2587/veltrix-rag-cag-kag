@@ -1,0 +1,5 @@
+cohere>=5.14.0
+chromadb==0.5.5
+rank-bm25==0.2.2
+networkx==3.3
+python-dotenv==1.0.1
